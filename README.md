@@ -1,27 +1,33 @@
-# 🤙🏼 Hi, I'm Micah | Cloud & Systems Engineer | Hybrid Athlete
+# Micah Odell
 
-### The Terminal & The Gym
-- Maintaining high availability across enterprise server fleets, monitoring infrastructure health, and automating operational workflows.
-- Writing Python, Bash, and PowerShell scripts to eliminate manual overhead, audit configurations, and automate cloud resources.
-- Pushing and preparing for my first Powerlifting Meet in 2027. Training for a 10k in May 2027
-- Managed by two cats who definitely own my apartment (photo of them below)
+Systems administrator in industrial manufacturing. I keep the servers behind the plant floor patched and running: Ignition gateways, historians, and the Windows boxes nobody wants rebooted mid-shift.
 
-## Professional Credentials
+## What I do day to day
 
-| Status | Certification |
-| :--- | :--- |
-| ✅ **Obtained** | **AWS Certified CloudOps Engineer - Associate** |
-| ✅ **Obtained** | **Terraform Associate** |
+- Patch roughly 900 servers across manufacturing sites around the world. For most of 2026 I did it mostly solo, in a role scoped for three people. Best quarter so far: about 87% compliance.
+- Troubleshoot Ignition gateways (high CPU, failover that didn't fail over) and write the post-mortem afterward.
+- Monitor AspenTech IP.21 and support Kepware, APC and Loftware at the plant level.
+- Write SOPs, including the onboarding guide for new analysts. Trained two teammates.
+- Take the after-hours call when a site has a problem.
 
----
+## What this GitHub is for
 
-### Current Training Cycles
-| Focus | Goal | Status |
-| :--- | :--- | :--- |
-| **Weight Class** | 2027 Powerlifting Comp Prep | 🟢 Active |
-| **Current Phase** | 3-Month Cut (Fat Loss / Retention) | 🟡 In Progress - lol struggling|
-| **Bodyweight Ops** | Caloric Deficit Hardening | 🔴 Critical (Hungry) |
+I'm moving toward OT/SCADA engineering, and this is where I learn in public: Python and Jython scripting, Ignition, and PLC basics. Every project gets a short write-up covering what it does, what broke, and what I'd change next time.
 
+<!-- Add projects here as you finish them, one line each:
+- **[project-name](link)**: what it does, in one sentence
+-->
 
-## The Goofballs
-<img width="1206" height="838" alt="IMG_9101" src="https://github.com/user-attachments/assets/7c649b3a-d136-46db-861c-da7eab002c97" />
+## Certifications
+
+- Working toward: Ignition Core
+
+<!-- Move a cert to an "Earned" line only after you've passed it. -->
+
+## Outside work
+
+Training for my first powerlifting meet in 2027 and a 10k in May. Managed by two cats who definitely own my apartment.
+
+<img width="600" alt="The Goofballs" src="https://github.com/user-attachments/assets/7c649b3a-d136-46db-861c-da7eab002c97" />
+
+[LinkedIn](https://www.linkedin.com/in/micah-o-34439319a)
