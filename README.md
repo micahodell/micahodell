@@ -17,7 +17,7 @@ I'm moving toward OT/SCADA engineering, and this is where I learn in public: Pyt
 <!-- Add projects here as you finish them, one line each:
 - **[project-name](link)**: what it does, in one sentence
 -->
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=micahodell&layout=compact&theme=dark&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=micahodell&layout=compact&theme=dark&hide_border=true)
 
 ## Certifications
 
