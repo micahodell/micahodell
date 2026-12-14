@@ -14,7 +14,7 @@ Systems administrator in manufacturing, moving into OT/SCADA engineering. I keep
 
 Where I practice Python, Jython, SQL, Ignition and PLC basics. Each project gets a short write-up: what it does, what broke, and what I'd change.
 
-- **patch-window-planner** (in progress): a tool for planning server patch windows
+- **[patch-window-planner](https://github.com/micahodell/patch-window-planner)** (in progress): a tool for planning server patch windows
 
 <!-- Add more projects here, one line each:
 - **[project-name](link)**: what it does, in one sentence
